@@ -15,9 +15,9 @@ import java.sql.Statement;
  * et créer automatiquement les tables si elles n'existent pas.
  */
 public class DatabaseConnection {
-    private static final String URL = "jdbc:postgresql://localhost:5432/bibliotheque_db";
-    private static final String USER = "administrateur";
-    private static final String PASSWORD = "Hypo18IUGE@#";
+    private static final String URL = "jdbc:postgresql://localhost:5432/librarymanagement";
+    private static final String USER = "pacome";
+    private static final String PASSWORD = "pac.10";
 
     /**
      * Obtient une connexion à la base PostgreSQL.
@@ -34,6 +34,7 @@ public class DatabaseConnection {
      */
     private static void initTables(Connection conn) throws SQLException {
         try (Statement stmt = conn.createStatement()) {
+            System.out.println("Création des tables...");
             // Table livres
             stmt.executeUpdate("""
                 CREATE TABLE IF NOT EXISTS livres (

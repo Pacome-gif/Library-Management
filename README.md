@@ -1,6 +1,6 @@
 # Gestion de Bibliothèque
 
-Projet Java réalisé par Wilson ROCHA.
+Projet Java réalisé par NGHAYEVI Pacôme.
 
 ## Fonctionnalités
 - Inscription de membres
